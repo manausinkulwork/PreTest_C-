@@ -1,0 +1,14 @@
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\bin\Debug\net9.0\Exam02.exe
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\bin\Debug\net9.0\Exam02.deps.json
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\bin\Debug\net9.0\Exam02.runtimeconfig.json
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\bin\Debug\net9.0\Exam02.dll
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\bin\Debug\net9.0\Exam02.pdb
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\obj\Debug\net9.0\Exam02.GeneratedMSBuildEditorConfig.editorconfig
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\obj\Debug\net9.0\Exam02.AssemblyInfoInputs.cache
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\obj\Debug\net9.0\Exam02.AssemblyInfo.cs
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\obj\Debug\net9.0\Exam02.csproj.CoreCompileInputs.cache
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\obj\Debug\net9.0\Exam02.dll
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\obj\Debug\net9.0\refint\Exam02.dll
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\obj\Debug\net9.0\Exam02.pdb
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\obj\Debug\net9.0\Exam02.genruntimeconfig.cache
+D:\Reinvention\codeExample\C#\join-us-technical-challenge-main\Exam02\obj\Debug\net9.0\ref\Exam02.dll
